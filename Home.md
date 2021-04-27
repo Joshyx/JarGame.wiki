@@ -1,3 +1,5 @@
+# JarGame Info
+
 JarGame is a small library for making games in Java. 
 It only handles things like drawing a window or collision-detection, 
 everything else has to be made by the developer.
@@ -10,6 +12,6 @@ everything else has to be made by the developer.
 
 ### Need Help?
 
-* Gettings started
+* [Gettings started](https://github.com/Joshyx/JarGame/wiki/Getting-Started)
 * Documentation
 
