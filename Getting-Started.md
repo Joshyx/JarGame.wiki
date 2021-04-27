@@ -8,7 +8,7 @@ Now, import net.joshix.jargame.main and write JarGame.init() at the beginning of
 This should look like this:
 
 ```java
-import net.joshix.jargame.main;
+import net.joshix.jargame.main.JarGame;
 
 public class Main() {
    public static void main(String[] args) {
@@ -27,7 +27,8 @@ Window.createWindow(TITLE, WIDTH, HEIGHT) takes in three parameters:
 
 This should look like this:
 ```java
-import net.joshix.jargame.main;
+import net.joshix.jargame.main.JarGame;
+import net.joshix.jargame.main.Window;
 
 public class Main() {
    public static void main(String[] args) {
