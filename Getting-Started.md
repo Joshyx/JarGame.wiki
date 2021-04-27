@@ -19,10 +19,11 @@ public class Main() {
 Now, when you run the program, you should see something like this in the console: `JarGame v1.2 loaded succesfully`
 
 ### Step 2: Creating a window
-To create a window, simply import net.joshix.jargame.screen and call Screen.show(WIDTH, HEIGHT) after the Main.init() method.
-Screen.show(WIDTH, HEIGHT) takes in two parameters:
+To create a window, simply import net.joshix.jargame.screen and call Screen.show(WIDTH, HEIGHT, TITLE) after the Main.init() method.
+Screen.show(WIDTH, HEIGHT, TITLE) takes in three parameters:
 * WIDTH is the width of your window as an integer
 * HEIGHT is the height of your window as an integer
+* TITLE is the title of the window, you can just use the name of your game as a String
 This should look like this:
 ```java
 import net.joshix.jargame.main;
@@ -32,8 +33,8 @@ public class Main() {
    public static void main(String[] args) {
       Main.init();
 
-      Screen.show(1920, 1080);
+      Screen.show(1920, 1080, "My Own Game");
    }
 }
 ```
-When you now run the program, a window should open with the given width and height
+When you now run the program, a window should open with the given width, height and the name of your game
