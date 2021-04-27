@@ -24,6 +24,7 @@ Screen.show(WIDTH, HEIGHT, TITLE) takes in three parameters:
 * WIDTH is the width of your window as an integer
 * HEIGHT is the height of your window as an integer
 * TITLE is the title of the window, you can just use the name of your game as a String
+
 This should look like this:
 ```java
 import net.joshix.jargame.main;
