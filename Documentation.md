@@ -1,0 +1,1 @@
+To help you making a game with JarGame, I've created a documentation. Here you'll find all the classes you might need and explanation on how to use them.
