@@ -4,7 +4,7 @@ This will be a quick tutorial in how to use [JarGame](https://github.com/Joshyx/
 ### Step 1: Setup
 Make sure you have downloaded [JarGame](https://github.com/Joshyx/JarGame) and imported it into your project.
 Create a Main class with a main() method which will be run at the start of the program.
-Now, import net.joshix.jargame.main and write Main.init() at the beginning of your main() method.
+Now, import net.joshix.jargame.main and write JarGame.init() at the beginning of your main() method.
 This should look like this:
 
 ```java
