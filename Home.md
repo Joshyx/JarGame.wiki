@@ -13,5 +13,5 @@ everything else has to be made by the developer.
 ### Need Help?
 
 * [Gettings started](https://github.com/Joshyx/JarGame/wiki/Getting-Started)
-* Documentation
+* [Documentation](https://github.com/Joshyx/JarGame/wiki/Documentation)
 
