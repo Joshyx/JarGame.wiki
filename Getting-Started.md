@@ -38,4 +38,29 @@ public class Main() {
    }
 }
 ```
-When you now run the program, a window should open with the given width, height and the name of your game
+When you now run the program, a window should open with the given width, height and the name of your game.
+
+### Step 3: Drawing on the window
+Now we will look at how you can draw shapes on the screen. First we will create a while()-loop after the Window.createWindow() function.
+In this loop, you can write Window.drawLine(X1, Y1, X2, Y2). Window.drawLine(X1, Y1, X2, Y2) takes in four parameters:
+* X1 is the x-coordinate of the beginning of your line
+* Y1 is the y-coordinate of the beginning of your line
+* X2 is the x-coordinate of the end of your line
+* Y2 is the y-coordinate of the end of your line
+You can put in whatever you want. In this example I'm writing Window.drawLine(10, 50, 342, 1043). _Tip: You can use Window.setColor(Color color) before you draw sth to change its color_
+```java
+import net.joshix.jargame.main.JarGame;
+import net.joshix.jargame.main.Window;
+
+public class Main() {
+   public static void main(String[] args) {
+      JarGame.init();
+
+      Window.createWindow("My Own Game", 1920, 1080);
+  
+      while(true) {
+         Window.drawLine(10, 50, 342, 1043);
+      }
+   }
+}
+```
