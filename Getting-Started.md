@@ -4,8 +4,8 @@ This will be a quick tutorial in how to use [JarGame](https://github.com/Joshyx/
 ### Step 1: Setup
 Make sure you have downloaded [JarGame](https://github.com/Joshyx/JarGame) and imported it into your project.
 Create a Main class with a main() method which will be run at the start of the program.
-Now, import net.joshix.jargame.main and write JarGame.init() at the beginning of your main() method.
-This should look like this:
+Now, import net.joshix.jargame.main and write JarGame.init() at the beginning of your main() method.\
+Your code should look like this:
 
 ```java
 import net.joshix.jargame.main.JarGame;
@@ -25,7 +25,7 @@ Window.createWindow(TITLE, WIDTH, HEIGHT) takes in three parameters:
 * WIDTH is the width of your window as an integer
 * HEIGHT is the height of your window as an integer
 
-This should look like this:
+Your code should look like this:
 ```java
 import net.joshix.jargame.main.JarGame;
 import net.joshix.jargame.main.Window;
