@@ -63,3 +63,17 @@ The window class of JarGame. Used for everything with windows.
 
 
 ## Sprite
+> class net.joshix.jargame.visuals.Sprite
+
+The base class for every sprite in the game
+
+### Constructor
+**public Sprite(String filePath, String tag)
+  **Parameters:**
+  * filePath:\
+    The path of the Image the sprite is representing\
+    _Type: String_
+  * tag:\
+    The tag of your Sprite. Used to identify it. Usually something like `Player` or `Enemy`.\
+    _Type: String_
+    
