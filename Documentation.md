@@ -1,21 +1,21 @@
 To help you making a game with [JarGame](https://github.com/Joshyx/JarGame), I've created a documentation. Here you'll find all the classes you might need and explanation on how to use them.
 
 # Packages
-### net.joshix.jargame.main
+### Main
 * [JarGame](https://github.com/Joshyx/JarGame/wiki/Documentation#JarGame)
 * [Window](https://github.com/Joshyx/JarGame/wiki/Documentation#Window)
 
-### net.joshix.jargame.visuals
+### Visuals
 * [Sprite](https://github.com/Joshyx/JarGame/wiki/Documentation#Sprite)
 * [AnimatedSprite](https://github.com/Joshyx/JarGame/wiki/Documentation#AnimatedSprite)
 
-### net.joshix.jargame.utils
+### Utils
 * [FileUtils](https://github.com/Joshyx/JarGame/wiki/Documentation#FileUtils)
 * [DirectoyUtils](https://github.com/Joshyx/JarGame/wiki/Documentation#DirectoyUtils)
 * [MathUtils](https://github.com/Joshyx/JarGame/wiki/Documentation#MathUtils)
 * [PythonClass](https://github.com/Joshyx/JarGame/wiki/Documentation#PythonClass)
 
-### net.joshix.jargame.events
+### Events
 * [InputHandler](https://github.com/Joshyx/JarGame/wiki/Documentation#InputHandler)
 
 
