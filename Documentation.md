@@ -9,9 +9,9 @@ To help you making a game with [JarGame](https://github.com/Joshyx/JarGame), I'v
 The main class of JarGame.
 
 ### Attributes
-* **static running**\
-  If JarGame is currently running\
-  _Type: boolean_
+* **static final VERSION**\
+  The current version of JarGame\
+  _Type: String_
 
 ### Methods
 * **static init()**\
@@ -20,7 +20,21 @@ The main class of JarGame.
   
 * **static close()**\
   Stops the program\
-  _Return Type: void_\
+  _Return Type: void_
+  
+* **static getUserLocale()**\
+  Returns the user's locale, for example `en_US` or `de_DE`\
+  _Return Type: String_
+  
+* **static getDateTime(String format)**\
+  Returns the current date & time, formatted as given in `format`\
+  [Formatting Options](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html)\
+  _Return Type: String_
+  
+* **static getDateTime(String format)**\
+  Returns the current date & time, formatted as given in `format`\
+  [Formatting Options](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html)\
+  _Return Type: String_
   
   
 ## Window
@@ -45,8 +59,4 @@ The window class of JarGame. Used for everything with windows.
     The KeyListener for the window(optional)\
     _Type: KeyListener_
 
-  _Return Type: void_
-  
-* **static close()**\
-  Stops the program\
   _Return Type: void_
