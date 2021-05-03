@@ -60,3 +60,6 @@ The window class of JarGame. Used for everything with windows.
     _Type: KeyListener_
 
   _Return Type: void_
+
+
+## Sprite
