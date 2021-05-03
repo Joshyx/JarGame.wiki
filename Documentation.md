@@ -1,6 +1,26 @@
 To help you making a game with [JarGame](https://github.com/Joshyx/JarGame), I've created a documentation. Here you'll find all the classes you might need and explanation on how to use them.
 
-
+# Packages
+> net.joshix.jargame.main
+## Classes
+* [JarGame](https://github.com/Joshyx/JarGame/wiki/Documentation#JarGame)
+* [Window](https://github.com/Joshyx/JarGame/wiki/Documentation#Window)
+\
+> net.joshix.jargame.visuals
+## Classes
+* [Sprite](https://github.com/Joshyx/JarGame/wiki/Documentation#Sprite)
+* [AnimatedSprite](https://github.com/Joshyx/JarGame/wiki/Documentation#AnimatedSprite)
+\
+> net.joshix.jargame.utils
+## Classes
+* [FileUtils](https://github.com/Joshyx/JarGame/wiki/Documentation#FileUtils)
+* [DirectoyUtils](https://github.com/Joshyx/JarGame/wiki/Documentation#DirectoyUtils)
+* [MathUtils](https://github.com/Joshyx/JarGame/wiki/Documentation#MathUtils)
+* [PythonClass](https://github.com/Joshyx/JarGame/wiki/Documentation#PythonClass)
+\
+> net.joshix.jargame.events
+## Classes
+* [InputHandler](https://github.com/Joshyx/JarGame/wiki/Documentation#InputHandler)
 
 
 ## JarGame
@@ -122,5 +142,5 @@ The base class for every sprite in the game
 
 * **destroy()**\
   Destroys the sprite\
-  **THE SPRIE CANNOT BE REACTIVATED! DO NOT CALL THIS WHEN YOU'RE NOT SURE!**
+  **THE SPRIE CANNOT BE REACTIVATED! DO NOT CALL THIS WHEN YOU'RE NOT SURE!**\
   _Return Type: void_
