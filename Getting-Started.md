@@ -41,8 +41,7 @@ public class Main() {
 When you now run the program, a window should open with the given width, height and the name of your game.
 
 ### Step 3: Drawing on the window
-Now we will look at how you can draw shapes on the screen. First we will create a while()-loop after the Window.createWindow() function.
-In this loop, you can write Window.drawLine(X1, Y1, X2, Y2). Window.drawLine(X1, Y1, X2, Y2) takes in four parameters:
+Now we will look at how you can draw shapes on the screen. First we will create a while()-loop after the Window.createWindow() function. This will be our GameLoop. In this loop, you can write Window.drawLine(X1, Y1, X2, Y2). Window.drawLine(X1, Y1, X2, Y2) takes in four parameters:
 * X1 is the x-coordinate of the beginning of your line
 * Y1 is the y-coordinate of the beginning of your line
 * X2 is the x-coordinate of the end of your line
@@ -64,3 +63,29 @@ public class Main() {
    }
 }
 ```
+
+### Drawing Sprites (Images) on the Window
+In JarGame, images are represented through sprites which you can draw on the window. To use sprites, you need to import net.joshix.jargame.visuals.Sprite. Now you can create a new variable of type Sprite after the Window.createWindow() function:
+`Sprite player = new Sprite("assets/player.png", "player");`. The first parameter is the path to the image on your computer and the second parameter is the tag of the sprite. This is used to identify the sprite. After you created the sprite, you can set its position be using `player.setPos(30, 384);`. This will set its position to x = 30 and y = 384. Now you can go into your MainLoop and write player.draw(). This will draw the sprite to the window.
+Your code should now look like this:
+```java
+import net.joshix.jargame.main.JarGame;
+import net.joshix.jargame.main.Window;
+import net.joshix.jargame.visuals.Sprite;
+
+public class Main() {
+   public static void main(String[] args) {
+      JarGame.init();
+
+      Window.createWindow("My Own Game", 1920, 1080);
+      Sprite player = new Sprite("assets/player.png", "player");
+      player.setPos(30, 384);
+  
+      while(true) {
+         Window.drawLine(10, 50, 342, 1043);
+         player.draw();
+      }
+   }
+}
+```
+Now write `player.movePos(1, 0);` in the GameLoop. What happens now?
