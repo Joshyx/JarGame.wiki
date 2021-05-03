@@ -68,7 +68,7 @@ The window class of JarGame. Used for everything with windows.
 The base class for every sprite in the game
 
 ### Constructor
-**public Sprite(String filePath, String tag)
+**public Sprite(String filePath, String tag)**\
   **Parameters:**
   * filePath:\
     The path of the Image the sprite is representing\
