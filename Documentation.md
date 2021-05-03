@@ -89,3 +89,38 @@ The base class for every sprite in the game
 * **tag**\
   The sprite's tag\
   _Type: String_
+
+* **isActive**\
+  If the sprite is currently active (drawn to the screen)\
+  _Type: boolean_
+
+### Methods
+* **setActive(boolean active)**\
+  Activates / Deactivates the sprite\
+  _Return Type: void_
+
+* **setPos(int x, int y)**\
+  Sets the position of the sprite to the given x and y\
+  _Return Type: void_
+
+* **movePos(int x, int y)**\
+  Adds x and y to the sprite's position\
+  _Return Type: void_
+
+* **setSize(int width, int height)**\
+  Sets the sprite's width and height to the given parameters\
+  _Return Type: void_
+
+* **collidesWith(Sprite other)**\
+  Checks if the sprite currently collides with the sprite given in `other`\
+  _Return Type: boolean_
+
+* **getCollidingSprites(String tag)**\
+  Returns a list of all sprites currently colliding with this sprite\
+  If a tag is given, only sprites with this tag are returned\
+  _Return Type: List\<Sprite\>_
+
+* **destroy()**\
+  Destroys the sprite\
+  **THE SPRIE CANNOT BE REACTIVATED! DO NOT CALL THIS WHEN YOU'RE NOT SURE!**
+  _Return Type: void_
